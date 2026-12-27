@@ -1090,8 +1090,8 @@ button:not(:disabled):not([aria-disabled="true"]):active,[role="button"]:active,
 .lp::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--color-indigo-600);transform:scaleX(0);transform-origin:left;opacity:0;pointer-events:none}
 .lp.is-pressing{transform:scale(.97)}
 .lp.is-pressing>label{background-color:var(--color-indigo-50)}
-.lp.is-pressing::after{opacity:1;animation:lpFill .5s linear forwards}
-@keyframes lpFill{to{transform:scaleX(1)}}
+.lp.is-pressing::after{animation:lpFill .3s linear .2s forwards}
+@keyframes lpFill{from{opacity:1;transform:scaleX(.4)}to{opacity:1;transform:scaleX(1)}}
 
 /* 彈出視窗 */
 .modal-back{animation:fadeIn .2s ease both}
